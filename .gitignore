@@ -1,0 +1,33 @@
+# Cabal / build output
+dist-newstyle/*
+dist/*
+.ghc.environment.*
+cabal.project.local
+cabal.project.local~
+cabal-dev/
+.cabal-sandbox/
+cabal.sandbox.config
+
+# Stack (only if you ever use it)
+.stack-work/
+
+# GHC build artifacts
+*.o
+*.hi
+*.dyn_o
+*.dyn_hi
+*.chi
+*.chs.h
+*.prof
+*.aux
+*.hp
+*.eventlog
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# HLS
+.hie/
