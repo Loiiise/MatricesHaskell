@@ -1,4 +1,11 @@
-module Main (main) where
+module LMultiplicationTests (main) where
+
+import Test.Hspec
+
+import LMatrix (add)
 
 main :: IO ()
-main = putStrLn "Test suite not yet implemented."
+main = hspec $
+  describe "add_dummy_test" $
+    it "tests if the dummy add function can be called" $
+      add 2 3 `shouldBe` (5 :: Int)
