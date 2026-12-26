@@ -8,7 +8,7 @@ mulitply matrices with eachother, aswell as a scalar with a vector or a matrix, 
 and a matrix with each other.
 -}
 
-module LMultiplication (Scalar,VectorElement,Vector,(*^)) where
+module LMultiplication (LMultiply (..)) where
 
 import LTypes
 
