@@ -90,6 +90,8 @@ test-suite l-matrix-test
 
     -- The entrypoint to the test suite.
     main-is:          Main.hs
+    other-modules:    LMultiplicationSpec
 
     -- Test dependencies.
     build-depends:    base ^>=4.20.2.0, l-matrix, hspec
+    build-tool-depends: hspec-discover:hspec-discover
